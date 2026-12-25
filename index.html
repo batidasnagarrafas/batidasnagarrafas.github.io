@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <!-- PIXEL AQUI -->
 <style>
-:root{--navy:#17356b;--pink:#e6478f;--green:#16a34a;--green-d:#128a3e;--bg:#fdf1f7;--ink:#1f2937}
+:root{--navy:#17356b;--pink:#e6478f;--green:#16a34a;--neon:#22ff66;--neon-d:#00c853;--bg:#fdf1f7;--ink:#1f2937}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:#fff;overflow-x:hidden}
@@ -29,14 +29,16 @@ h1 em{font-style:normal;color:var(--navy)}
 h2{font-size:28px;margin-bottom:24px}
 h2 em{font-style:normal;color:var(--pink)}
 .kicker{display:inline-block;background:#fde7f1;color:var(--navy);border:1px solid #f7c3da;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
-.proof{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid #fbd5e6;border-radius:999px;padding:9px 16px;font-weight:800;font-size:15px;color:var(--navy);margin-bottom:20px}
-.proof b{color:#f59e0b;font-size:18px;letter-spacing:2px}
+.proof{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid #fbd5e6;border-radius:999px;padding:10px 18px;font-weight:800;font-size:15px;color:var(--navy);margin-bottom:14px}
+.live-dot{width:10px;height:10px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon),0 0 20px var(--neon);animation:pulseDot 1.2s ease-in-out infinite;flex:0 0 10px}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.45}}
 .sub{font-size:19px;font-weight:700;margin:14px 0 20px;color:#374151}
 .hero-pic{width:100%;max-width:440px;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:18px;margin:0 auto 18px;box-shadow:0 10px 24px rgba(23,53,107,.16)}
-.reason{font-size:19px;font-weight:700;color:var(--navy);margin-bottom:6px}
-.por{font-weight:700;letter-spacing:.06em;margin-top:16px}
-.botao-checkout{display:block;margin:22px auto 0;max-width:420px;background:linear-gradient(180deg,var(--green),var(--green-d));color:#fff;text-decoration:none;font-weight:900;font-size:19px;text-transform:uppercase;padding:20px 16px;border-radius:999px;box-shadow:0 10px 24px rgba(22,163,74,.35)}
+.por{font-weight:800;letter-spacing:.06em;margin-top:8px;color:var(--navy)}
+.botao-checkout{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px auto 0;max-width:420px;background:linear-gradient(180deg,var(--neon),var(--neon-d));color:#062812;text-decoration:none;font-weight:900;font-size:19px;text-transform:uppercase;padding:20px 18px;border-radius:999px;border:2px solid #8affb0;box-shadow:0 0 18px rgba(34,255,102,.55),0 10px 24px rgba(0,200,83,.35);transition:transform .12s ease,box-shadow .12s ease}
+.botao-checkout:hover{box-shadow:0 0 26px rgba(34,255,102,.8),0 12px 26px rgba(0,200,83,.45)}
 .botao-checkout:active{transform:scale(.98)}
+.cart-ico{width:22px;height:22px;flex:0 0 22px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .trust{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:20px;font-size:14px;font-weight:700;color:var(--navy);text-transform:uppercase}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .card{background:#fff;border:2px solid #fbd5e6;border-radius:20px;padding:18px 10px;font-weight:700;color:var(--navy);font-size:16px;line-height:1.3}
@@ -98,10 +100,12 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
   <h1>270 Batidas na Garrafa <em>Prontas em Minutos</em></h1>
   <p class="sub">receitas geladas proteicas e fáceis para fazer na rotina ou uma renda extra</p>
   <img class="hero-pic" src="mockup-batidas-3d.jpg" width="1080" height="1080" alt="Combo 3D de batidas na garrafa, precificação e materiais incluídos">
-  <div class="proof"><b>★★★★★</b> 4.233 pessoas adquiriram essa semana</div>
-  <p class="reason">Escolha sua opção favorita, bata em minutos e leve na garrafa.</p>
+  <div class="proof"><span class="live-dot" aria-hidden="true"></span> 320 pessoas adquiriram essa semana</div>
   <p class="por">PROMOÇÃO EXCLUSIVA ATÉ 1º DE JANEIRO DE 2027</p>
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero as minhas 270 receitas</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero minhas 270 batidas</span>
+  </a>
   <div class="trust"><span>⏱ Acesso imediato</span><span>🔒 Compra segura</span><span>🏅 30 dias de garantia</span></div>
 </div></section>
 
@@ -117,7 +121,10 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
     <div class="card"><i>🚰</i>Feitas para levar na garrafa</div>
     <div class="card"><i>📱</i>PDF visual para abrir no celular</div>
   </div>
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero mais praticidade</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero mais praticidade</span>
+  </a>
 </div></section>
 
 <!-- 3. SLIDE AUTOMÁTICO / CONTEÚDO -->
@@ -139,7 +146,10 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
       <button type="button" class="slider-btn" id="nextSlide" aria-label="Próxima imagem">›</button>
     </div>
   </div>
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero ver as receitas</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero ver as receitas</span>
+  </a>
 </div></section>
 
 <!-- 4. DOR x SOLUÇÃO -->
@@ -157,14 +167,20 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
     <li>Receitas com calorias, proteínas e substituições prontas.</li>
     <li>Opções para secar, ganhar massa ou manter o foco no verão.</li>
   </ul>
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero minha meta de proteína</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero minha meta de proteína</span>
+  </a>
 </div></section>
 
 <!-- 5. ENCERRAMENTO: OFERTA FINAL + GARANTIA + DÚVIDAS FREQUENTES -->
 <section class="alt"><div class="wrap">
   <h2>Comece hoje com as <em>receitas</em></h2>
   <p class="por">PROMOÇÃO EXCLUSIVA ATÉ 1º DE JANEIRO DE 2027</p>
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero as minhas 270 receitas</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero minhas 270 batidas</span>
+  </a>
   <div class="garantia"><b>30 dias de garantia</b>Teste as receitas. Se não for para você, peça o reembolso dentro de 30 dias.</div>
 
   <div class="faq-box">
@@ -189,7 +205,10 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
     </div>
   </div>
 
-  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero as minhas 270 receitas</a>
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">
+    <svg class="cart-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h3l2.2 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 7H6.2"/></svg>
+    <span>Quero minhas 270 batidas</span>
+  </a>
   <div class="trust"><span>⏱ Acesso imediato</span><span>🔒 Compra segura</span></div>
 </div></section>
 
