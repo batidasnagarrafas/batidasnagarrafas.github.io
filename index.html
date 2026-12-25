@@ -68,6 +68,15 @@ h2 em,h1 em{font-style:normal;color:var(--pink)}
 .list li::before{content:"✓";flex:0 0 34px;height:34px;border-radius:50%;background:#dcfce7;color:var(--green);display:grid;place-items:center;font-weight:900}
 .garantia{background:#fff;border:2px solid #bbf7d0;border-radius:22px;padding:22px;margin-top:28px}
 .garantia b{color:var(--green);font-size:30px;display:block}
+
+/* DÚVIDAS FREQUENTES */
+.faq-box{margin-top:26px;text-align:left}
+.faq-box h3{color:var(--navy);font-size:22px;font-weight:900;text-align:center;margin-bottom:14px}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.faq-item{background:#fff;border:2px solid #fbd5e6;border-radius:16px;padding:14px 16px}
+.faq-item summary{cursor:pointer;font-weight:800;color:var(--navy);font-size:17px;list-style:none}
+.faq-item p{margin-top:10px;color:#4b5563;font-size:16px;line-height:1.5}
+
 footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;background:#f9fafb}
 @media(min-width:900px){h1{font-size:44px}h2{font-size:34px}.wrap{max-width:760px}.grid{grid-template-columns:repeat(4,1fr)}.card:last-child:nth-child(odd){grid-column:auto}.slide{flex:0 0 22%}.slide img{height:175px}.slide p{font-size:12px}}
 </style>
@@ -152,7 +161,7 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
   <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero minha meta de proteína</a>
 </div></section>
 
-<!-- 5. ENCERRAMENTO: OFERTA FINAL + GARANTIA -->
+<!-- 5. ENCERRAMENTO: OFERTA FINAL + GARANTIA + DÚVIDAS FREQUENTES -->
 <section class="alt"><div class="wrap">
   <h2>Comece hoje com as <em>90 receitas</em></h2>
   <p class="old">De R$ 97,00</p>
@@ -160,6 +169,30 @@ footer{padding:28px 18px 40px;text-align:center;font-size:13px;color:#6b7280;bac
   <p class="price">R$ 11,99</p>
   <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero as 90 receitas</a>
   <div class="garantia"><b>30 dias de garantia</b>Teste as receitas. Se não for para você, peça o reembolso dentro de 30 dias.</div>
+
+  <div class="faq-box">
+    <h3>Dúvidas frequentes</h3>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Como eu recebo o material após a compra?</summary>
+        <p>Assim que o pagamento é aprovado na Kirvano, o acesso é liberado para você abrir e baixar direto no celular, tablet ou computador.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso comprar suplemento caro ou difícil?</summary>
+        <p>Não. As receitas têm foco em praticidade e trazem trocas para você adaptar ao que já tem na rotina.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Serve para o calor, pós-praia ou renda extra?</summary>
+        <p>Sim. Tem opções geladas para levar na garrafa e também ajuda quem quer montar combos para vender.</p>
+      </details>
+      <details class="faq-item">
+        <summary>E se eu não gostar do conteúdo?</summary>
+        <p>Você conta com 30 dias de garantia para testar e solicitar o reembolso dentro do prazo.</p>
+      </details>
+    </div>
+  </div>
+
+  <a class="botao-checkout" href="https://pay.kirvano.com/e559a81c-e688-42c2-9a06-89dd8a867583">Quero as 90 receitas</a>
   <div class="trust"><span>⏱ Acesso imediato</span><span>🔒 Compra segura</span></div>
 </div></section>
 
